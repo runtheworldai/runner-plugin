@@ -18,7 +18,7 @@ Runner gives you AI Super Advisors that know your business and keep it moving. T
 
 | | |
 |---|---|
-| **Runner connector** | Runner's hosted MCP server at `https://app.runtheworld.ai/api/mcp`. Nothing to install or run. |
+| **Runner connector** | Runner's hosted MCP server at `https://app.runtheworld.ai/api/mcp/directory`. Nothing to install or run. |
 | **business-check-in** | How the business is doing, in a few lines. |
 | **social-media-posts** | Plan and draft a week or a month of posts. |
 | **approvals** | Clear what's waiting for your OK. |
@@ -38,7 +38,7 @@ Then run `/mcp`, choose **runner** and sign in with your Runner account.
 
 **Claude (web, desktop and mobile)**
 
-In Settings → Connectors, add a custom connector with `https://app.runtheworld.ai/api/mcp` and sign in with your Runner account. Step by step: [Use Runner in Claude and ChatGPT](https://www.runtheworld.ai/guides/use-runner-in-claude-and-chatgpt).
+In Settings → Connectors, add a custom connector with `https://app.runtheworld.ai/api/mcp/directory` and sign in with your Runner account. Step by step: [Use Runner in Claude and ChatGPT](https://www.runtheworld.ai/guides/use-runner-in-claude-and-chatgpt).
 
 ## Your account, your data
 

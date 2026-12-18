@@ -2,7 +2,7 @@
   "mcpServers": {
     "runner": {
       "type": "http",
-      "url": "https://app.runtheworld.ai/api/mcp"
+      "url": "https://app.runtheworld.ai/api/mcp/directory"
     }
   }
 }
