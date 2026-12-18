@@ -1,5 +1,6 @@
 {
   "name": "runner",
+  "displayName": "Runner AI by Run The World",
   "version": "1.0.0",
   "description": "Business Super Intelligence: know how your business is doing, then move posts, leads, deals and ads.",
   "author": {
@@ -9,6 +10,9 @@
   },
   "homepage": "https://www.runtheworld.ai",
   "privacyPolicyUrl": "https://www.runtheworld.ai/privacy",
+  "termsOfServiceUrl": "https://www.runtheworld.ai/terms",
+  "supportUrl": "https://www.runtheworld.ai/support",
+  "documentationUrl": "https://www.runtheworld.ai/guides/use-runner-in-claude-and-chatgpt",
   "repository": "https://github.com/runtheworldai/runner-plugin",
   "license": "MIT",
   "keywords": [
