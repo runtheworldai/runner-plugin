@@ -1,0 +1,25 @@
+{
+  "name": "runner-plugin",
+  "owner": {
+    "name": "Run The World",
+    "email": "team@runtheworld.ai"
+  },
+  "metadata": {
+    "description": "Runner AI by Run The World for Claude: the Runner connector and skills for running your business from the chat."
+  },
+  "plugins": [
+    {
+      "name": "runner",
+      "source": "./",
+      "description": "Business Super Intelligence: know how your business is doing, then move posts, leads, deals and ads.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Run The World",
+        "email": "team@runtheworld.ai"
+      },
+      "homepage": "https://www.runtheworld.ai",
+      "license": "MIT",
+      "category": "productivity"
+    }
+  ]
+}

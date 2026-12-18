@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "runner": {
+      "type": "http",
+      "url": "https://app.runtheworld.ai/api/mcp"
+    }
+  }
+}

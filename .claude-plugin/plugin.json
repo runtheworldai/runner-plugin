@@ -1,0 +1,25 @@
+{
+  "name": "runner",
+  "version": "1.0.0",
+  "description": "Business Super Intelligence: know how your business is doing, then move posts, leads, deals and ads.",
+  "author": {
+    "name": "Run The World",
+    "email": "team@runtheworld.ai",
+    "url": "https://www.runtheworld.ai"
+  },
+  "homepage": "https://www.runtheworld.ai",
+  "privacyPolicyUrl": "https://www.runtheworld.ai/privacy",
+  "repository": "https://github.com/runtheworldai/runner-plugin",
+  "license": "MIT",
+  "keywords": [
+    "business",
+    "marketing",
+    "social media",
+    "crm",
+    "sales",
+    "leads",
+    "ads",
+    "analytics",
+    "small business"
+  ]
+}
