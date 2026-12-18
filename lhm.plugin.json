@@ -3,12 +3,22 @@
   "name": "Runner AI by Run The World",
   "version": "1.0.0",
   "description": "Business Super Intelligence: know how your business is doing, then move posts, leads, deals and ads.",
+  "category": "business",
   "author": "Run The World",
   "authorUrl": "https://www.runtheworld.ai",
   "homepage": "https://www.runtheworld.ai",
   "icon": "https://www.runtheworld.ai/icon-512.png",
   "cloudEndpoint": "https://app.runtheworld.ai/api/mcp",
-  "tags": ["business", "marketing", "social-media", "crm", "sales", "ads", "analytics", "small-business"],
+  "tags": [
+    "business",
+    "marketing",
+    "social-media",
+    "crm",
+    "sales",
+    "ads",
+    "analytics",
+    "small-business"
+  ],
   "tools": [],
   "resources": [],
   "prompts": []
