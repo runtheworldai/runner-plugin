@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/icon.png" alt="Runner" width="120" height="120">
-</p>
-
 # Runner AI by Run The World
 
 **Business Super Intelligence: know how your business is doing, then move posts, leads, deals and ads.**
