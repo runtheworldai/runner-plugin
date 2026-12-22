@@ -7,7 +7,6 @@
   "author": "Run The World",
   "authorUrl": "https://www.runtheworld.ai",
   "homepage": "https://www.runtheworld.ai",
-  "icon": "https://www.runtheworld.ai/icon-512.png",
   "cloudEndpoint": "https://app.runtheworld.ai/api/mcp",
   "tags": [
     "business",
