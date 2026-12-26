@@ -12,7 +12,7 @@
       "name": "runner",
       "source": "./",
       "description": "Business Super Intelligence: know how your business is doing, then move posts, leads, deals and ads.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": {
         "name": "Run The World",
         "email": "team@runtheworld.ai"
